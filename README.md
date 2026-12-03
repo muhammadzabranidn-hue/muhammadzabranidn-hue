@@ -1,65 +1,79 @@
+<div align="center">
+
 # Hi there, I'm Zabran! 👋
 
-> **Front-End Developer & UI/UX Enthusiast** based in Jakarta, Indonesia.  
-> Crafting clean, responsive, and aesthetic web & mobile experiences.
+**Web Developer & UI/UX Enthusiast** based in Jakarta, Indonesia.  
+*Crafting clean, responsive, and functional web & mobile experiences from front to back.*
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-zabran.netlify.app-000000?style=flat-square&logo=netlify&logoColor=white)](https://zabran.netlify.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-M%20Zabran%20Assyafiq-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/m-zabran-assyafiq)
+[![Email](https://img.shields.io/badge/Email-Let's%20Collaborate-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:muhammadzabranidn@gmail.com)
+
+</div>
 
 ---
 
 ### 🚀 About Me
 
-- 🏫 **Student:** Vocational High School Student majoring in **Software Engineering**.
-- 💻 **Role:** Junior Web Developer & Front-End Specialist.
-- 🎨 **Passions:** Web design, mobile app development, photography, videography, and visual storytelling.
-- 🎯 **Current Focus:** Building scalable web applications using modern JavaScript frameworks and exploring cross-platform mobile development.
+I am a Vocational High School student majoring in **Software Engineering** with a strong focus on modern web and mobile application development. I bridge the gap between aesthetic UI/UX design and solid backend architecture to build seamless digital products.
+
+- 💻 **Role:** Junior Full-Stack Web Developer & UI/UX Designer
+- 🎯 **Current Focus:** Building scalable web applications, database management, and exploring cross-platform mobile development.
+- 🎨 **Beyond Coding:** Passionate about photography, videography, and visual storytelling.
 
 ---
 
 ### 🛠️ Tech Stack & Tools
 
-#### **Frontend Engineering**
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/javascript-%23F7DF1E.svg?style=for-the-badge&logo=javascript&logoColor=black)
-![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white)
+Berikut adalah beberapa teknologi, bahasa, dan perangkat kerja yang biasa saya gunakan dalam mewujudkan berbagai proyek digital:
 
-#### **UI/UX & Creative Tools**
-![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)
-![Framer](https://img.shields.io/badge/framer-black?style=for-the-badge&logo=framer&logoColor=white)
-![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=for-the-badge&logo=notion&logoColor=white)
+#### **Frontend & Mobile Development**
+> Membangun antarmuka pengguna yang interaktif, responsif, dan nyaman dipandang, baik untuk platform web maupun seluler.
+> 
+> ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+> ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+> ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+> ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
+> ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
 
-#### **Environment & Workflow**
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
+#### **Backend & Database**
+> Mengembangkan logika sisi server dan pengelolaan struktur basis data yang andal untuk memastikan fungsionalitas aplikasi berjalan lancar.
+> 
+> ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+> ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+
+#### **UI/UX Design & Prototyping**
+> Merancang alur pengalaman pengguna (*user flow*), *wireframe*, hingga purwarupa visual berstandar industri sebelum masuk ke tahap penulisan kode.
+> 
+> ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
+> ![Framer](https://img.shields.io/badge/Framer-0055FF?style=for-the-badge&logo=framer&logoColor=white)
+
+#### **Version Control, Workflow & Productivity**
+> Perangkat pendukung kolaborasi, manajemen versi kode, dan produktivitas harian agar alur kerja pengembangan proyek lebih terstruktur.
+> 
+> ![Git](https://img.shields.io/badge/Git-F05033?style=for-the-badge&logo=git&logoColor=white)
+> ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+> ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
+> ![Notion](https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=notion&logoColor=white)
 
 ---
 
 ### 📊 GitHub Analytics
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=muhammadzabranidn-hue&show_icons=true&theme=codeSTACKr&hide_border=true" alt="Zabran's GitHub Stats" width="49%" />
-</p>
-
 <div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=muhammadzabranidn-hue&theme=codeSTACKr" alt="GitHub Stats" height="160">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=muhammadzabranidn-hue&theme=codeSTACKr" alt="Top Languages" height="160">
+  <img src="https://github-readme-stats.vercel.app/api?username=muhammadzabranidn-hue&show_icons=true&theme=codeSTACKr&hide_border=true" alt="Zabran's GitHub Stats" width="49%" />
+  <img src="https://streak-stats.demolab.com?user=muhammadzabranidn-hue&theme=codeSTACKr&hide_border=true" alt="GitHub Streak" width="49%" />
 </div>
 
-<p align="center">
-  <img width="70%" src="https://streak-stats.demolab.com?user=muhammadzabranidn-hue&theme=codeSTACKr&hide_border=true" /
-</p>
+<br/>
 
-
----
-
-### 📬 Connect with Me
-
-- 🌐 [Zabran's Portfolio](https://zabran.netlify.app)
-- 💼 [Connect LinkedIn](https://www.linkedin.com/in/m-zabran-assyafiq)
-- ✉️ [Collab With Me](mailto:muhammadzabranidn@gmail.com)
+<div align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=muhammadzabranidn-hue&theme=codeSTACKr" alt="GitHub Profile Details" height="165" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=muhammadzabranidn-hue&theme=codeSTACKr" alt="Top Languages" height="165" />
+</div>
 
 ---
 
-<p align="center">
-  <i>"Design and code aren't just about how something looks, but how it feels and works."</i>
-</p>
+<div align="center">
+  <p><i>"Design and code aren't just about how something looks, but how it feels and works."</i></p>
+</div>
