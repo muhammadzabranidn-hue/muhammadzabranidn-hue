@@ -28,8 +28,6 @@ I am a Vocational High School student majoring in **Software Engineering** with 
 Berikut adalah beberapa teknologi, bahasa, dan perangkat kerja yang biasa saya gunakan dalam mewujudkan berbagai proyek digital:
 
 #### **Frontend & Mobile Development**
-> Membangun antarmuka pengguna yang interaktif, responsif, dan nyaman dipandang, baik untuk platform web maupun seluler.
-> 
 > ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 > ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 > ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
@@ -37,20 +35,14 @@ Berikut adalah beberapa teknologi, bahasa, dan perangkat kerja yang biasa saya g
 > ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
 
 #### **Backend & Database**
-> Mengembangkan logika sisi server dan pengelolaan struktur basis data yang andal untuk memastikan fungsionalitas aplikasi berjalan lancar.
-> 
 > ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
 > ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
 #### **UI/UX Design & Prototyping**
-> Merancang alur pengalaman pengguna (*user flow*), *wireframe*, hingga purwarupa visual berstandar industri sebelum masuk ke tahap penulisan kode.
-> 
 > ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
 > ![Framer](https://img.shields.io/badge/Framer-0055FF?style=for-the-badge&logo=framer&logoColor=white)
 
 #### **Version Control, Workflow & Productivity**
-> Perangkat pendukung kolaborasi, manajemen versi kode, dan produktivitas harian agar alur kerja pengembangan proyek lebih terstruktur.
-> 
 > ![Git](https://img.shields.io/badge/Git-F05033?style=for-the-badge&logo=git&logoColor=white)
 > ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 > ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
