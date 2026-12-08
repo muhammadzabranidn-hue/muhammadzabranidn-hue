@@ -23,9 +23,23 @@ I am a Vocational High School student majoring in **Software Engineering** with 
 
 ---
 
+### 🌱 Currently Learning
+
+Expanding my front-end engineering toolkit to build more modular, type-safe, and scalable modern web interfaces:
+
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+
+- **React:** Component-based architecture, state management, and hooks.
+- **TypeScript:** Static typing for cleaner, more maintainable JavaScript codebases.
+- **Tailwind CSS:** Utility-first styling for rapid, consistent UI development.
+
+---
+
 ### 🛠️ Tech Stack & Tools
 
-Berikut adalah beberapa teknologi, bahasa, dan perangkat kerja yang biasa saya gunakan dalam mewujudkan berbagai proyek digital:
+Here are the core languages, frameworks, and tools I use to bring digital projects to life:
 
 #### **Frontend & Mobile Development**
 > ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
