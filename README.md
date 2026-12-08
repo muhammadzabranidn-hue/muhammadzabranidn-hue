@@ -79,6 +79,17 @@ Here are the core languages, frameworks, and tools I use to bring digital projec
 </div>
 
 ---
+### 🤝 Open for Collaboration
+
+I am always open to connecting with fellow developers, designers, and creators for learning exchanges, open-source initiatives, student projects, and early-career opportunities.
+
+- **Front-End & Responsive Web Interfaces:** Building clean, accessible, and mobile-friendly layouts using HTML5, CSS3, JavaScript, and Bootstrap.
+- **Full-Stack Web Fundamentals:** Developing dynamic web pages and CRUD workflows backed by PHP and MySQL.
+- **UI/UX Design & Prototyping:** Translating ideas into structured user flows, wireframes, and interactive prototypes in Figma or Framer.
+- **Cross-Platform Mobile & Visual Media:** Collaborating on early-stage Flutter interfaces and visual storytelling assets such as photography and video edits.
+
+Feel free to reach out via [LinkedIn](https://www.linkedin.com/in/m-zabran-assyafiq) or [Email](mailto:muhammadzabranidn@gmail.com) if you have a project idea or would like to team up.
+---
 
 <div align="center">
   <p><i>"Design and code aren't just about how something looks, but how it feels and works."</i></p>
