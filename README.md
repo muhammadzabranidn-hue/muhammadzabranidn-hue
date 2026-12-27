@@ -64,7 +64,7 @@ Here are the core languages, frameworks, and tools I use to bring digital projec
 ### 📊 GitHub Analytics
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=muhammadzabranidn-hue&theme=tokyonight" alt="GitHub Streak" width="85%" /><img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=muhammadzabranidn-hue&theme=tokyonight" alt="GitHub Profile Details" height="165" /><img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=muhammadzabranidn-hue&theme=tokyonight" alt="Top Languages" height="165" />
+  <img src="https://streak-stats.demolab.com?user=muhammadzabranidn-hue&theme=tokyonight" alt="GitHub Streak" width="85%" /><img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=muhammadzabranidn-hue&theme=tokyonight" alt="GitHub Profile Details" width="55%" /><img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=muhammadzabranidn-hue&theme=tokyonight" alt="Top Languages" width="30%" />
 </div>
 
 ---
