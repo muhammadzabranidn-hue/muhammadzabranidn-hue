@@ -1,6 +1,6 @@
 <div align="center">
 
-<!-- Header Banner SVG (Rect) -->
+<!-- Header Banner SVG (Soft) -->
 <img width="100%" src="https://capsule-render.vercel.app/api?type=soft&color=0:0F172A,100:0284C7&height=110&section=header&animation=fadeIn" alt="Header Banner" />
 
 # Hi there, I'm Zabran! 👋
@@ -64,15 +64,7 @@ Here are the core languages, frameworks, and tools I use to bring digital projec
 ### 📊 GitHub Analytics
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=muhammadzabranidn-hue&show_icons=true&bg_color=0F172A&title_color=38BDF8&icon_color=38BDF8&text_color=E2E8F0&hide_border=true" alt="Zabran's GitHub Stats" width="49%" />
-  <img src="https://streak-stats.demolab.com?user=muhammadzabranidn-hue&background=0F172A&border=0F172A&stroke=1E293B&ring=38BDF8&fire=38BDF8&currStreakNum=E2E8F0&sideNums=E2E8F0&currStreakLabel=38BDF8&sideLabels=94A3B8&dates=64748B&hide_border=true" alt="GitHub Streak" width="49%" />
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=muhammadzabranidn-hue&theme=tokyonight" alt="GitHub Profile Details" height="165" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=muhammadzabranidn-hue&theme=tokyonight" alt="Top Languages" height="165" />
+  <img src="https://streak-stats.demolab.com?user=muhammadzabranidn-hue&theme=tokyonight" alt="GitHub Streak" width="85%" /><img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=muhammadzabranidn-hue&theme=tokyonight" alt="GitHub Profile Details" height="165" /><img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=muhammadzabranidn-hue&theme=tokyonight" alt="Top Languages" height="165" />
 </div>
 
 ---
@@ -91,6 +83,6 @@ Feel free to reach out via [LinkedIn](https://www.linkedin.com/in/m-zabran-assya
 <div align="center">
   <p><i>"Design and code aren't just about how something looks, but how it feels and works."</i></p>
 
-<!-- Footer Banner SVG (Rect) -->
+<!-- Footer Banner SVG (Soft) -->
 <img width="100%" src="https://capsule-render.vercel.app/api?type=soft&color=0:0284C7,100:0F172A&height=80&section=footer" alt="Footer Banner" />
 </div>
