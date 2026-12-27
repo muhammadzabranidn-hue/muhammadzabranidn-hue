@@ -1,17 +1,24 @@
 <div align="center">
 
+<!-- Header Banner SVG (Rect) -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=soft&color=0:0F172A,100:0284C7&height=110&section=header&animation=fadeIn" alt="Header Banner" />
+
 # Hi there, I'm Zabran! 👋
 
-**Web Developer & UI/UX Enthusiast** based in Jakarta, Indonesia.  
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=540&lines=Web+Developer+%26+UI%2FUX+Enthusiast;Junior+Full-Stack+Web+Developer;Software+Engineering+Student;Photography+%26+Visual+Storyteller" alt="Typing SVG" />
+</a>
+
 *Crafting clean, responsive, and functional web & mobile experiences from front to back.*
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-zabran.netlify.app-000000?style=flat-square&logo=netlify&logoColor=white)](https://zabran.netlify.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-M%20Zabran%20Assyafiq-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/m-zabran-assyafiq)
-[![Email](https://img.shields.io/badge/Email-Let's%20Collaborate-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:muhammadzabranidn@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-zabran.netlify.app-0F172A?style=flat-square&logo=netlify&logoColor=38BDF8)](https://zabran.netlify.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-M%20Zabran%20Assyafiq-0284C7?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/m-zabran-assyafiq)
+[![Email](https://img.shields.io/badge/Email-Let's%20Collaborate-0F172A?style=flat-square&logo=gmail&logoColor=38BDF8)](mailto:muhammadzabranidn@gmail.com)
 
 </div>
 
----
+<!-- Divider SVG -->
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="Divider" />
 
 ### 🚀 About Me
 
@@ -27,9 +34,9 @@ I am a Vocational High School student majoring in **Software Engineering** with 
 
 Expanding my front-end engineering toolkit to build more modular, type-safe, and scalable modern web interfaces:
 
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+<div align="left">
+  <img src="https://skillicons.dev/icons?i=react,ts,tailwind&theme=dark" alt="Currently Learning Icons" />
+</div>
 
 - **React:** Component-based architecture, state management, and hooks.
 - **TypeScript:** Static typing for cleaner, more maintainable JavaScript codebases.
@@ -42,43 +49,35 @@ Expanding my front-end engineering toolkit to build more modular, type-safe, and
 Here are the core languages, frameworks, and tools I use to bring digital projects to life:
 
 #### **Frontend & Mobile Development**
-> ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-> ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-> ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-> ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
-> ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+> <img src="https://skillicons.dev/icons?i=html,css,js,bootstrap,flutter&theme=dark" alt="Frontend and Mobile Icons" />
 
 #### **Backend & Database**
-> ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-> ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+> <img src="https://skillicons.dev/icons?i=php,mysql&theme=dark" alt="Backend and Database Icons" />
 
 #### **UI/UX Design & Prototyping**
-> ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
-> ![Framer](https://img.shields.io/badge/Framer-0055FF?style=for-the-badge&logo=framer&logoColor=white)
+> <img src="https://skillicons.dev/icons?i=figma,framer&theme=dark" alt="UI UX Design Icons" />
 
 #### **Version Control, Workflow & Productivity**
-> ![Git](https://img.shields.io/badge/Git-F05033?style=for-the-badge&logo=git&logoColor=white)
-> ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-> ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-> ![Notion](https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=notion&logoColor=white)
+> <img src="https://skillicons.dev/icons?i=git,github,vscode,notion&theme=dark" alt="Workflow and Tools Icons" />
 
 ---
 
 ### 📊 GitHub Analytics
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=muhammadzabranidn-hue&show_icons=true&theme=codeSTACKr&hide_border=true" alt="Zabran's GitHub Stats" width="49%" />
-  <img src="https://streak-stats.demolab.com?user=muhammadzabranidn-hue&theme=codeSTACKr&hide_border=true" alt="GitHub Streak" width="49%" />
+  <img src="https://github-readme-stats.vercel.app/api?username=muhammadzabranidn-hue&show_icons=true&bg_color=0F172A&title_color=38BDF8&icon_color=38BDF8&text_color=E2E8F0&hide_border=true" alt="Zabran's GitHub Stats" width="49%" />
+  <img src="https://streak-stats.demolab.com?user=muhammadzabranidn-hue&background=0F172A&border=0F172A&stroke=1E293B&ring=38BDF8&fire=38BDF8&currStreakNum=E2E8F0&sideNums=E2E8F0&currStreakLabel=38BDF8&sideLabels=94A3B8&dates=64748B&hide_border=true" alt="GitHub Streak" width="49%" />
 </div>
 
 <br/>
 
 <div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=muhammadzabranidn-hue&theme=codeSTACKr" alt="GitHub Profile Details" height="165" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=muhammadzabranidn-hue&theme=codeSTACKr" alt="Top Languages" height="165" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=muhammadzabranidn-hue&theme=tokyonight" alt="GitHub Profile Details" height="165" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=muhammadzabranidn-hue&theme=tokyonight" alt="Top Languages" height="165" />
 </div>
 
 ---
+
 ### 🤝 Open for Collaboration
 
 I am always open to connecting with fellow developers, designers, and creators for learning exchanges, open-source initiatives, student projects, and early-career opportunities.
@@ -89,8 +88,10 @@ I am always open to connecting with fellow developers, designers, and creators f
 - **Cross-Platform Mobile & Visual Media:** Collaborating on early-stage Flutter interfaces and visual storytelling assets such as photography and video edits.
 
 Feel free to reach out via [LinkedIn](https://www.linkedin.com/in/m-zabran-assyafiq) or [Email](mailto:muhammadzabranidn@gmail.com) if you have a project idea or would like to team up.
----
 
 <div align="center">
   <p><i>"Design and code aren't just about how something looks, but how it feels and works."</i></p>
+
+<!-- Footer Banner SVG (Rect) -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=soft&color=0:0284C7,100:0F172A&height=80&section=footer" alt="Footer Banner" />
 </div>
