@@ -82,6 +82,7 @@ Feel free to reach out via [LinkedIn](https://www.linkedin.com/in/m-zabran-assya
 
 <div align="center">
   <p><i>"Design and code aren't just about how something looks, but how it feels and works."</i></p>
+  <img src="https://komarev.com/ghpvc/?username=muhammadzabranidn-hue&label=Profile%20Views&color=7cf2ff&style=flat-square" alt="Profile Views" />
 
 <!-- Footer Banner SVG (Soft) -->
 <img width="100%" src="https://capsule-render.vercel.app/api?type=soft&color=0:0284C7,100:0F172A&height=80&section=footer" alt="Footer Banner" />
