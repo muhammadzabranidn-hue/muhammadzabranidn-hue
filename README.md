@@ -4,7 +4,6 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=soft&color=0:0F172A,100:0284C7&height=110&section=header&animation=fadeIn" alt="Header Banner" />
 
 # Hi there, I'm Zabran! 👋
-
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=540&lines=Web+Developer+%26+UI%2FUX+Enthusiast;Junior+Full-Stack+Web+Developer;Software+Engineering+Student;Photography+%26+Visual+Storyteller" alt="Typing SVG" />
 </a>
@@ -18,7 +17,7 @@
 </div>
 
 <!-- Divider SVG -->
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="Divider" />
+---
 
 ### 🚀 About Me
 
