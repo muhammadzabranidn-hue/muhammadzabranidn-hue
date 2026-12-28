@@ -69,20 +69,33 @@ Here are the core languages, frameworks, and tools I use to bring digital projec
 
 ---
 
+<div align="center">
+
 ### 🤝 Open for Collaboration
 
 I am always open to connecting with fellow developers, designers, and creators for learning exchanges, open-source initiatives, student projects, and early-career opportunities.
 
-- **Front-End & Responsive Web Interfaces:** Building clean, accessible, and mobile-friendly layouts using HTML5, CSS3, JavaScript, and Bootstrap.
-- **Full-Stack Web Fundamentals:** Developing dynamic web pages and CRUD workflows backed by PHP and MySQL.
-- **UI/UX Design & Prototyping:** Translating ideas into structured user flows, wireframes, and interactive prototypes in Figma or Framer.
-- **Cross-Platform Mobile & Visual Media:** Collaborating on early-stage Flutter interfaces and visual storytelling assets such as photography and video edits.
+<br/>
 
-Feel free to reach out via [LinkedIn](https://www.linkedin.com/in/m-zabran-assyafiq) or [Email](mailto:muhammadzabranidn@gmail.com) if you have a project idea or would like to team up.
+**Front-End & Responsive Web Interfaces** · HTML5, CSS3, JavaScript, Bootstrap  
+**Full-Stack Web Fundamentals** · Dynamic web pages & CRUD workflows with PHP and MySQL  
+**UI/UX Design & Prototyping** · User flows, wireframes & interactive prototypes in Figma or Framer  
+**Cross-Platform Mobile & Visual Media** · Early-stage Flutter interfaces, photography & video edits
 
-<div align="center">
-  <p><i>"Design and code aren't just about how something looks, but how it feels and works."</i></p>
-  <img src="https://komarev.com/ghpvc/?username=muhammadzabranidn-hue&label=Profile%20Views&color=7cf2ff&style=flat-square" alt="Profile Views" />
+<br/>
+
+<p>
+  <a href="https://www.linkedin.com/in/m-zabran-assyafiq"><b>Connect with me ↗</b></a> &nbsp;·&nbsp;
+  <a href="mailto:muhammadzabranidn@gmail.com"><b>Get in touch by email ↗</b></a>
+</p>
+
+<br/>
+
+<p><i>"Design and code aren't just about how something looks, but how it feels and works."</i></p>
+
+<img src="https://komarev.com/ghpvc/?username=muhammadzabranidn-hue&label=Profile%20Views&color=38BDF8&style=flat-square" alt="Profile Views" />
+
+</div>
 
 <!-- Footer Banner SVG (Soft) -->
 <img width="100%" src="https://capsule-render.vercel.app/api?type=soft&color=0:0284C7,100:0F172A&height=80&section=footer" alt="Footer Banner" />
